@@ -1,4 +1,5 @@
 Welcome to the Traffic-Jam-Game wiki!
+[Here's a picture of the program](https://gyazo.com/934c364f1e619beb2981994779b9b7f3)
 
 **Initial Configuration**
 Two groups of 5 people are crossing a river in opposite directions by hopping on rocks.
