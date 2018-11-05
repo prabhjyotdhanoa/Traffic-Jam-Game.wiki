@@ -5,7 +5,7 @@ Two groups of 5 people are crossing a river in opposite directions by hopping on
 
 5 red people. and 5 blue people.
 There are eleven spots (numbered 1 − 11) and in the starting configuration, the gap is in between the two groups.
-![](https://gyazo.com/934c364f1e619beb2981994779b9b7f3)
+![https://gyazo.com/934c364f1e619beb2981994779b9b7f3](https://gyazo.com/934c364f1e619beb2981994779b9b7f3)
 
 **Goal**
 The objective is for the two groups of red and blue people to exchange sides.
